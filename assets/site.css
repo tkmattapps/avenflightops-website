@@ -1,0 +1,72 @@
+/* V1 Ventures site. Colours: Aven's own (the app's palette and the logo's
+   cream and mint, decision 456). One stylesheet, no scripts, no trackers. */
+@font-face { font-family:'Big Shoulders Display'; src:url('BigShouldersDisplay-Variable.ttf') format('truetype'); font-weight:100 900; font-display:swap; }
+:root {
+  --navy:#070C22; --ink:#0E1A2B; --panel:#16263D; --panel2:#1D3350;
+  --fog:#B8C4D9; --fog2:#7E8FAC; --paper:#EFEBDF; --cream:#F7EAD6; --mint:#9DCFB0; --green:#4FAE7C;
+  --line:rgba(184,196,217,0.16);
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--navy); color:var(--fog); font:17px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+a { color:var(--mint); }
+a:hover { color:var(--cream); }
+.wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+.hd { font-family:'Big Shoulders Display', 'Avenir Next Condensed', system-ui, sans-serif; color:var(--cream); letter-spacing:0.01em; line-height:1.05; }
+
+/* Top bar */
+header.top { border-bottom:1px solid var(--line); }
+header.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:68px; flex-wrap:wrap; padding-top:10px; padding-bottom:10px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--cream); }
+.brand .v1 { font-family:'Big Shoulders Display', system-ui, sans-serif; font-weight:800; font-size:28px; letter-spacing:0.02em; }
+.brand .llc { font-size:13px; color:var(--fog2); letter-spacing:0.12em; text-transform:uppercase; }
+nav.main { display:flex; gap:22px; flex-wrap:wrap; }
+nav.main a { color:var(--fog); text-decoration:none; font-size:15px; }
+nav.main a:hover, nav.main a[aria-current="page"] { color:var(--cream); }
+
+/* Hero */
+.hero { padding-top:88px; padding-bottom:72px; }
+.hero h1 { font-weight:800; font-size:clamp(44px, 8vw, 84px); margin:0 0 18px; }
+.hero p.lead { font-size:clamp(18px, 2.2vw, 22px); max-width:640px; margin:0; color:var(--fog); }
+.eyebrow { color:var(--mint); font-size:13px; letter-spacing:0.16em; text-transform:uppercase; margin:0 0 14px; }
+
+/* Sections */
+section { padding:56px 0; border-top:1px solid var(--line); }
+section h2 { font-weight:700; font-size:clamp(30px, 4.5vw, 44px); margin:0 0 20px; }
+section h3 { color:var(--cream); font-size:19px; margin:0 0 6px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px; }
+.card { background:var(--ink); border:1px solid var(--line); border-radius:16px; padding:22px; min-width:0; }
+.card p { margin:0; }
+
+/* Product card on the company page */
+.product { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.3fr); gap:28px; align-items:center; background:var(--ink); border:1px solid var(--line); border-radius:20px; padding:32px; text-decoration:none; color:inherit; }
+.product:hover { border-color:var(--mint); color:inherit; }
+.product .logo { display:flex; align-items:center; gap:18px; }
+.product .logo img.star { width:84px; height:84px; }
+.product .logo img.word { height:64px; width:auto; }
+.product .go { color:var(--mint); font-weight:600; margin-top:14px; display:inline-block; }
+@media (max-width:720px) { .product { grid-template-columns:1fr; padding:24px; } }
+
+/* Aven page hero */
+.aven-hero .mark { display:flex; align-items:center; gap:22px; margin-bottom:28px; }
+.aven-hero .mark img.star { width:96px; height:96px; }
+.aven-hero .mark img.word { height:76px; width:auto; }
+.tag { color:var(--mint); font-family:'Big Shoulders Display', system-ui, sans-serif; font-weight:700; font-size:clamp(26px, 4vw, 36px); margin:0 0 14px; }
+.sub { color:var(--cream); font-size:clamp(18px, 2.2vw, 22px); font-weight:600; margin:-6px 0 18px; }
+.pill { display:inline-block; border:1px solid var(--mint); color:var(--mint); border-radius:999px; padding:4px 14px; font-size:14px; margin-top:24px; }
+
+/* Long text (privacy, support) */
+.prose { max-width:808px; padding-top:48px; padding-bottom:72px; }
+.prose h1 { font-weight:800; font-size:clamp(38px, 6vw, 56px); margin:0 0 8px; }
+.prose h2 { font-family:inherit; color:var(--cream); font-size:21px; margin:36px 0 8px; }
+.prose ul { padding-left:22px; }
+.prose li { margin:6px 0; }
+.draft { background:var(--panel); border:1px dashed var(--fog2); border-radius:12px; padding:12px 16px; font-size:15px; margin:18px 0 8px; }
+
+footer { border-top:1px solid var(--line); padding:28px 0 40px; font-size:14px; color:var(--fog2); }
+footer .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+footer a { color:var(--fog); text-decoration:none; }
+footer nav { display:flex; gap:18px; flex-wrap:wrap; }
+
+.brand img.star { width:34px; height:34px; }
+.brand img.word { height:28px; width:auto; }
